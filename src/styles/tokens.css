@@ -1,0 +1,92 @@
+:root,
+[data-theme='dark'] {
+  --bg-canvas: #0e1116;
+  --bg-surface: #151921;
+  --bg-surface-elevated: #1c222d;
+  --bg-surface-hover: #212836;
+  --bg-inset: #10141b;
+
+  --border-subtle: #222936;
+  --border-strong: #323c4e;
+  --border-focus: #f59e0b;
+
+  --text-primary: #eef2f7;
+  --text-secondary: #98a4b7;
+  --text-muted: #6c778b;
+  --text-inverse: #0e1116;
+
+  --accent-primary: #f59e0b;
+  --accent-primary-hover: #fbbf24;
+  --accent-primary-soft: rgba(245, 158, 11, 0.12);
+
+  --status-done: #10b981;
+  --status-done-soft: rgba(16, 185, 129, 0.13);
+  --status-progress: #38bdf8;
+  --status-progress-soft: rgba(56, 189, 248, 0.13);
+  --status-danger: #f87171;
+  --status-danger-soft: rgba(248, 113, 113, 0.14);
+
+  --area-frontend: #f472b6;
+  --area-backend: #38bdf8;
+  --area-fullstack: #a78bfa;
+  --area-mobile: #34d399;
+  --area-qa: #fbbf24;
+  --area-devops: #fb923c;
+  --area-data: #2dd4bf;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 10px 28px rgba(0, 0, 0, 0.32);
+  --shadow-popover: 0 14px 36px rgba(0, 0, 0, 0.48);
+  --shadow-modal: 0 24px 64px rgba(0, 0, 0, 0.65);
+
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+}
+
+[data-theme='light'] {
+  --bg-canvas: #f8f7f4;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-surface-hover: #f3f1ec;
+  --bg-inset: #f2f0eb;
+
+  --border-subtle: #e6e2da;
+  --border-strong: #cfc9bd;
+  --border-focus: #c2410c;
+
+  --text-primary: #14171c;
+  --text-secondary: #535c68;
+  --text-muted: #7a8390;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #c2410c;
+  --accent-primary-hover: #9a3412;
+  --accent-primary-soft: rgba(194, 65, 12, 0.1);
+
+  --status-done: #047857;
+  --status-done-soft: rgba(4, 120, 87, 0.11);
+  --status-progress: #0369a1;
+  --status-progress-soft: rgba(3, 105, 161, 0.11);
+  --status-danger: #b91c1c;
+  --status-danger-soft: rgba(185, 28, 28, 0.1);
+
+  --area-frontend: #be185d;
+  --area-backend: #0369a1;
+  --area-fullstack: #6d28d9;
+  --area-mobile: #047857;
+  --area-qa: #b45309;
+  --area-devops: #c2410c;
+  --area-data: #0f766e;
+
+  --shadow-card: 0 1px 2px rgba(20, 23, 28, 0.04);
+  --shadow-card-hover: 0 10px 26px rgba(20, 23, 28, 0.08);
+  --shadow-popover: 0 14px 36px rgba(20, 23, 28, 0.14);
+  --shadow-modal: 0 24px 64px rgba(20, 23, 28, 0.24);
+}

@@ -1,0 +1,1982 @@
+{
+  "generatedAt": "2026-12-11T19:47:08.571Z",
+  "totalCount": 97,
+  "sources": [
+    "curadoria-inicial",
+    "CollabCodeTech/backend-challenges",
+    "backend-br/desafios",
+    "robsonsilv4/mobile-challenges",
+    "qa-brasil/qa-challenges",
+    "github-search:fullstack",
+    "github-search:data",
+    "github-search:backend",
+    "github-search:frontend"
+  ],
+  "challenges": [
+    {
+      "id": "felipefialho-frontend-challenges",
+      "title": "Coletânea de Desafios Reais de Frontend",
+      "company": "Comunidade Frontend BR",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Lista colaborativa mantida por Felipe Fialho reunindo dezenas de testes técnicos reais de frontend aplicados por empresas brasileiras e internacionais.",
+      "techTags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vue"
+      ],
+      "repoUrl": "https://github.com/felipefialho/frontend-challenges",
+      "repoOwner": "felipefialho",
+      "repoName": "frontend-challenges",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 15048,
+      "updatedAt": "2026-10-09T23:29:32Z",
+      "license": "MIT"
+    },
+    {
+      "id": "backend-br-desafios",
+      "title": "Desafios Oficiais Backend BR (APIs, Criptografia e Concorrência)",
+      "company": "Backend BR",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Problemas práticos de mercado focados em arquitetura de APIs, regras de negócio, criptografia, encurtador de URLs, pontos de interesse e autenticação.",
+      "techTags": [
+        "Backend",
+        "REST API",
+        "Arquitetura",
+        "Segurança",
+        "SQL"
+      ],
+      "repoUrl": "https://github.com/backend-br/desafios",
+      "repoOwner": "backend-br",
+      "repoName": "desafios",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 2741,
+      "updatedAt": "2026-11-18T19:37:52Z",
+      "license": "MIT"
+    },
+    {
+      "id": "picpay-picpay-desafio-backend",
+      "title": "PicPay Simplificado — Transferências entre Usuários e Lojistas",
+      "company": "PicPay",
+      "area": "backend",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "API REST para plataforma de pagamentos simplificada com cadastro de usuários/lojistas, validação de saldo, autorizador externo, transações atômicas e serviço de notificação.",
+      "techTags": [
+        "REST API",
+        "Transações",
+        "Java",
+        "Node.js",
+        "Go",
+        "PostgreSQL"
+      ],
+      "repoUrl": "https://github.com/PicPay/picpay-desafio-backend",
+      "repoOwner": "PicPay",
+      "repoName": "picpay-desafio-backend",
+      "defaultBranch": "main",
+      "stars": 2300,
+      "license": null,
+      "updatedAt": "2026-02-11T19:35:22Z",
+      "source": "curadoria-inicial",
+      "featured": true
+    },
+    {
+      "id": "robsonsilv4-mobile-challenges",
+      "title": "Desafios Técnicos Mobile (Android, iOS, Flutter & RN)",
+      "company": "Comunidade Mobile BR",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Compilação de testes técnicos mobile reais com foco em consumo de APIs, cache offline, navegação, arquitetura MVVM/Clean e testes unitários.",
+      "techTags": [
+        "Android",
+        "Kotlin",
+        "iOS",
+        "Swift",
+        "Flutter",
+        "React Native"
+      ],
+      "repoUrl": "https://github.com/robsonsilv4/mobile-challenges",
+      "repoOwner": "robsonsilv4",
+      "repoName": "mobile-challenges",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 457,
+      "updatedAt": "2025-02-19T13:34:30Z",
+      "license": "MIT"
+    },
+    {
+      "id": "qa-brasil-qa-challenges",
+      "title": "Desafios de Automação de Testes Web, API e Mobile",
+      "company": "QA Brasil",
+      "area": "qa",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Coletânea de testes técnicos de QA exigidos por empresas envolvendo automação E2E, testes de contrato/API, BDD com Gherkin e estratégias de qualidade.",
+      "techTags": [
+        "Cypress",
+        "Playwright",
+        "Selenium",
+        "API Testing",
+        "BDD"
+      ],
+      "repoUrl": "https://github.com/qa-brasil/qa-challenges",
+      "repoOwner": "qa-brasil",
+      "repoName": "qa-challenges",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 213,
+      "updatedAt": "2026-08-25T13:25:08Z",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "routeasy-challenge-fullstack",
+      "title": "Sistema de Entregas e Rotas com Geolocalização",
+      "company": "RoutEasy",
+      "area": "fullstack",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Aplicação Full-Stack ponta a ponta integrando cadastro de entregas, geocodificação de endereços, mapa interativo e persistência em banco de dados.",
+      "techTags": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Mapas",
+        "REST API"
+      ],
+      "repoUrl": "https://github.com/RoutEasy/challenge-fullstack",
+      "repoOwner": "RoutEasy",
+      "repoName": "challenge-fullstack",
+      "defaultBranch": "master",
+      "stars": 38,
+      "license": "MIT",
+      "updatedAt": "2020-08-12T19:12:21Z",
+      "source": "curadoria-inicial",
+      "featured": true
+    },
+    {
+      "id": "idwall-desafios-devops",
+      "title": "Desafios Práticos de DevOps, Terraform e Kubernetes",
+      "company": "Idwall",
+      "area": "devops",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Cenários reais de SRE e DevOps cobrindo infraestrutura como código com Terraform, containerização Docker, orquestração Kubernetes e automação CI/CD.",
+      "techTags": [
+        "Terraform",
+        "Kubernetes",
+        "Docker",
+        "AWS",
+        "CI/CD"
+      ],
+      "repoUrl": "https://github.com/idwall/desafios-devops",
+      "repoOwner": "idwall",
+      "repoName": "desafios-devops",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 22,
+      "updatedAt": "2019-06-25T16:44:57Z",
+      "license": null
+    },
+    {
+      "id": "meliuz-challenge-data-science",
+      "title": "Case Prático de Data Science e Modelagem Preditiva",
+      "company": "Méliuz",
+      "area": "data",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Desafio técnico público focado em análise exploratória, engenharia de features, modelagem estatística e comunicação de resultados de negócio.",
+      "techTags": [
+        "Python",
+        "Data Science",
+        "Machine Learning",
+        "Pandas",
+        "SQL"
+      ],
+      "repoUrl": "https://github.com/meliuz/challenge-data-science",
+      "repoOwner": "meliuz",
+      "repoName": "challenge-data-science",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": true,
+      "stars": 5,
+      "updatedAt": "2026-05-22T18:24:48Z",
+      "license": null
+    },
+    {
+      "id": "bytebase-takehome",
+      "title": "Bytebase Engineering Take-Home Assignments",
+      "company": "Bytebase",
+      "area": "fullstack",
+      "seniority": "senior",
+      "language": "en",
+      "description": "Testes práticos oficiais da Bytebase para engenharia Backend e Full-Stack, acompanhados dos critérios explícitos de avaliação técnica e arquitetural.",
+      "techTags": [
+        "Go",
+        "TypeScript",
+        "SQL",
+        "Arquitetura",
+        "System Design"
+      ],
+      "repoUrl": "https://github.com/bytebase/takehome",
+      "repoOwner": "bytebase",
+      "repoName": "takehome",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": true
+    },
+    {
+      "id": "collabcodetech-backend-challenges",
+      "title": "Lista Colaborativa de Testes Técnicos Backend",
+      "company": "CollabCodeTech",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório clássico e aberto da comunidade brasileira compilando testes práticos de backend de diversas empresas do Brasil e do mundo.",
+      "techTags": [
+        "Backend",
+        "APIs",
+        "Microsserviços",
+        "Docker",
+        "SQL"
+      ],
+      "repoUrl": "https://github.com/CollabCodeTech/backend-challenges",
+      "repoOwner": "CollabCodeTech",
+      "repoName": "backend-challenges",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 10033,
+      "updatedAt": "2026-02-04T00:02:22Z",
+      "license": "MIT"
+    },
+    {
+      "id": "iuricode-desafios-frontend",
+      "title": "Desafios Frontend com Layouts Reais no Figma",
+      "company": "IuriCode",
+      "area": "frontend",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "Coleção aberta de desafios de interface baseados em protótipos no Figma para praticar semântica HTML, CSS moderno, responsividade e componentização.",
+      "techTags": [
+        "HTML",
+        "CSS",
+        "Figma",
+        "JavaScript",
+        "React"
+      ],
+      "repoUrl": "https://github.com/iuricode/desafios-frontend",
+      "repoOwner": "iuricode",
+      "repoName": "desafios-frontend",
+      "defaultBranch": "main",
+      "stars": 893,
+      "license": "MIT",
+      "updatedAt": "2026-10-23T23:44:36Z",
+      "source": "curadoria-inicial",
+      "featured": false
+    },
+    {
+      "id": "woovibr-jobs",
+      "title": "Woovi Engineering Challenges (TypeScript, GraphQL & Pix)",
+      "company": "Woovi",
+      "area": "fullstack",
+      "seniority": "pleno",
+      "language": "en",
+      "description": "Repositório oficial de vagas e desafios práticos da Woovi com forte foco em TypeScript, Node.js, React, GraphQL, testes automatizados e sistemas financeiros.",
+      "techTags": [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "GraphQL",
+        "MongoDB"
+      ],
+      "repoUrl": "https://github.com/woovibr/jobs",
+      "repoOwner": "woovibr",
+      "repoName": "jobs",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 358,
+      "updatedAt": "2026-09-04T20:06:15Z",
+      "license": null
+    },
+    {
+      "id": "1sti-desafio-frontend",
+      "title": "1STi — desafio frontend",
+      "company": "1STi",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por 1STi.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/1STi/desafio-frontend",
+      "repoOwner": "1STi",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "master",
+      "stars": 326,
+      "license": "MIT",
+      "updatedAt": "2023-01-20T19:34:18Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "shsarv-data-analytics-projects-in-python",
+      "title": "shsarv — Data Analytics Projects in python",
+      "company": "shsarv",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "A collection of data analysis and visualization projects designed to uncover insights from diverse datasets. These projects include analyses on COVID-19 trends, stock trading patterns, housing market prices, IoT data, and more, showcasing the power of data-driven storytelling.",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/shsarv/Data-Analytics-Projects-in-python",
+      "repoOwner": "shsarv",
+      "repoName": "Data-Analytics-Projects-in-python",
+      "defaultBranch": "main",
+      "stars": 297,
+      "license": "MIT",
+      "updatedAt": "2026-08-13T10:45:22Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "rocketseat-backend-challenge",
+      "title": "Desafio Backend — Arquitetura e Regras de Negócio",
+      "company": "Rocketseat",
+      "area": "backend",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Desafio técnico prático de backend focado em design de APIs, modelagem de dados, autenticação e testes automatizados.",
+      "techTags": [
+        "Node.js",
+        "TypeScript",
+        "REST API",
+        "Testes"
+      ],
+      "repoUrl": "https://github.com/Rocketseat/backend-challenge",
+      "repoOwner": "Rocketseat",
+      "repoName": "backend-challenge",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 90,
+      "updatedAt": "2024-11-29T16:58:44Z",
+      "license": null
+    },
+    {
+      "id": "siddhujetty-product-analytics-insights-collection",
+      "title": "siddhujetty — Product analytics insights collection",
+      "company": "siddhujetty",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "My Solutions to  \"A Collection of Data Science Take-Home Challenges\" by Giulio Palombo.",
+      "techTags": [
+        "Machine Learning"
+      ],
+      "repoUrl": "https://github.com/siddhujetty/Product-analytics-insights-collection",
+      "repoOwner": "siddhujetty",
+      "repoName": "Product-analytics-insights-collection",
+      "defaultBranch": "master",
+      "stars": 79,
+      "license": null,
+      "updatedAt": "2019-10-17T22:04:52Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "picpay-picpay-jr-devops-challenge",
+      "title": "Desafio DevOps Júnior — Automação e Infraestrutura",
+      "company": "PicPay",
+      "area": "devops",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "Desafio prático do PicPay para avaliar fundamentos de Linux, containers Docker, automação de deploy, monitoramento e boas práticas de Cloud.",
+      "techTags": [
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Cloud",
+        "Shell"
+      ],
+      "repoUrl": "https://github.com/PicPay/picpay-jr-devops-challenge",
+      "repoOwner": "PicPay",
+      "repoName": "picpay-jr-devops-challenge",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 75,
+      "updatedAt": "2024-07-02T21:28:19Z",
+      "license": null
+    },
+    {
+      "id": "giuliana-bezerra-picpay-desafio-backend",
+      "title": "giuliana-bezerra — picpay desafio backend",
+      "company": "giuliana-bezerra",
+      "area": "backend",
+      "seniority": "senior",
+      "language": "pt-BR",
+      "description": "Projeto elaborado para solucionar o desafio para uma vaga backend com perfil sênior. A solução desenvolvida é basicamente uma versão simplificada do PicPay.",
+      "techTags": [
+        "Java"
+      ],
+      "repoUrl": "https://github.com/giuliana-bezerra/picpay-desafio-backend",
+      "repoOwner": "giuliana-bezerra",
+      "repoName": "picpay-desafio-backend",
+      "defaultBranch": "main",
+      "stars": 72,
+      "license": null,
+      "updatedAt": "2024-03-18T22:15:51Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "buildrun-tech-buildrun-desafio-backend-btg-pactual",
+      "title": "buildrun-tech — buildrun desafio backend btg pactual",
+      "company": "buildrun-tech",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Resolução do desafio backend do BTG Pactual",
+      "techTags": [
+        "Java",
+        "Spring Boot",
+        "MongoDB"
+      ],
+      "repoUrl": "https://github.com/buildrun-tech/buildrun-desafio-backend-btg-pactual",
+      "repoOwner": "buildrun-tech",
+      "repoName": "buildrun-desafio-backend-btg-pactual",
+      "defaultBranch": "main",
+      "stars": 65,
+      "license": null,
+      "updatedAt": "2024-07-13T18:30:35Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "fernanda-kipper-desafio-backend-uber",
+      "title": "Fernanda-Kipper — desafio backend uber",
+      "company": "Fernanda-Kipper",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Solução do desafio de backend da Uber desenvolvido durante o vídeo https://youtu.be/eFgeO9M9lLw",
+      "techTags": [
+        "Java",
+        "Spring Boot",
+        "AWS"
+      ],
+      "repoUrl": "https://github.com/Fernanda-Kipper/desafio-backend-uber",
+      "repoOwner": "Fernanda-Kipper",
+      "repoName": "desafio-backend-uber",
+      "defaultBranch": "main",
+      "stars": 62,
+      "license": null,
+      "updatedAt": "2023-12-17T15:29:12Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "giuliana-bezerra-todolist-desafio-backendjr",
+      "title": "giuliana-bezerra — todolist desafio backendjr",
+      "company": "giuliana-bezerra",
+      "area": "backend",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "API para gerenciar tarefas (CRUD) que faz parte do desafio de vaga para pessoas desenvolvedoras backend júnior, que se candidatam para a Simplify.",
+      "techTags": [
+        "Java",
+        "REST API"
+      ],
+      "repoUrl": "https://github.com/giuliana-bezerra/todolist-desafio-backendjr",
+      "repoOwner": "giuliana-bezerra",
+      "repoName": "todolist-desafio-backendjr",
+      "defaultBranch": "main",
+      "stars": 62,
+      "license": null,
+      "updatedAt": "2023-07-01T20:20:41Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "adib-card-tray-demo",
+      "title": "adib — Card Tray Demo",
+      "company": "adib",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "A clone of Apple's Wallet app",
+      "techTags": [
+        "Swift",
+        "iOS"
+      ],
+      "repoUrl": "https://github.com/adib/Card-Tray-Demo",
+      "repoOwner": "adib",
+      "repoName": "Card-Tray-Demo",
+      "defaultBranch": "master",
+      "stars": 57,
+      "license": "GPL-3.0",
+      "updatedAt": "2017-05-25T07:38:57Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "myfreecomm-desafio-frontend",
+      "title": "myfreecomm — desafio frontend",
+      "company": "myfreecomm",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Teste para candidatos a vagas de design",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/myfreecomm/desafio-frontend",
+      "repoOwner": "myfreecomm",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "master",
+      "stars": 54,
+      "license": null,
+      "updatedAt": "2020-10-21T21:32:14Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "pineapplehq-hiring-exercises",
+      "title": "pineapplehq — hiring exercises",
+      "company": "pineapplehq",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Welcome Hiring Process & Exercises - heywelcome.com",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/pineapplehq/hiring-exercises",
+      "repoOwner": "pineapplehq",
+      "repoName": "hiring-exercises",
+      "defaultBranch": "master",
+      "stars": 52,
+      "license": null,
+      "updatedAt": "2021-09-07T16:01:36Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "mottu-ops-desafio-backend",
+      "title": "Mottu-ops — Desafio BackEnd",
+      "company": "Mottu-ops",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório com instruções para candidatos a vaga de desenvolvedor backend dotnet",
+      "techTags": [
+        "C#"
+      ],
+      "repoUrl": "https://github.com/Mottu-ops/Desafio-BackEnd",
+      "repoOwner": "Mottu-ops",
+      "repoName": "Desafio-BackEnd",
+      "defaultBranch": "main",
+      "stars": 44,
+      "license": null,
+      "updatedAt": "2024-11-14T00:53:18Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "aliarslanansari-data-science-study",
+      "title": "aliarslanansari — Data Science Study",
+      "company": "aliarslanansari",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "This repository contains jupyter notebook and other resources made by me during learning Data Science",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/aliarslanansari/Data-Science-Study",
+      "repoOwner": "aliarslanansari",
+      "repoName": "Data-Science-Study",
+      "defaultBranch": "master",
+      "stars": 43,
+      "license": null,
+      "updatedAt": "2020-06-10T15:56:28Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "mostqi-desafios-frontend",
+      "title": "mostqi — desafios frontend",
+      "company": "mostqi",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafios para vagas de desenvolvedor front-end.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/mostqi/desafios-frontend",
+      "repoOwner": "mostqi",
+      "repoName": "desafios-frontend",
+      "defaultBranch": "main",
+      "stars": 43,
+      "license": null,
+      "updatedAt": "2022-07-12T13:16:17Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "andrestoga-take_home_robotics_coding_test",
+      "title": "andrestoga — take home robotics coding test",
+      "company": "andrestoga",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "This repository contains all the take-home coding tests I've done during my job hunting in Robotics.",
+      "techTags": [
+        "C++",
+        "Python"
+      ],
+      "repoUrl": "https://github.com/andrestoga/take_home_robotics_coding_test",
+      "repoOwner": "andrestoga",
+      "repoName": "take_home_robotics_coding_test",
+      "defaultBranch": "master",
+      "stars": 42,
+      "license": null,
+      "updatedAt": "2020-03-06T04:16:42Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "gabrielreira-data-science-challenges",
+      "title": "GabrielReira — Data Science Challenges",
+      "company": "GabrielReira",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Four challenges involving data science knowledge and process automation using Python.",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/GabrielReira/Data-Science-Challenges",
+      "repoOwner": "GabrielReira",
+      "repoName": "Data-Science-Challenges",
+      "defaultBranch": "main",
+      "stars": 40,
+      "license": "MIT",
+      "updatedAt": "2024-11-27T19:43:40Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "arecvlohe-tech-interview-projects",
+      "title": "arecvlohe — tech interview projects",
+      "company": "arecvlohe",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "A list of take-home assessments for companies local and remote",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/arecvlohe/tech-interview-projects",
+      "repoOwner": "arecvlohe",
+      "repoName": "tech-interview-projects",
+      "defaultBranch": "master",
+      "stars": 36,
+      "license": "MIT",
+      "updatedAt": "2025-04-04T01:38:08Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "eqi-investimentos-desafio-frontend",
+      "title": "eqi-investimentos — desafio frontend",
+      "company": "eqi-investimentos",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Bem vindo ao desafio para Desenvolvedor Front-end.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/eqi-investimentos/desafio-frontend",
+      "repoOwner": "eqi-investimentos",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "main",
+      "stars": 33,
+      "license": null,
+      "updatedAt": "2024-04-24T12:26:57Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "lucasmpw-desafio-backend",
+      "title": "lucasmpw — desafio backend",
+      "company": "lucasmpw",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio para oportunidade de Desenvolvedor Backend na CredPago",
+      "techTags": [
+        "BACKEND"
+      ],
+      "repoUrl": "https://github.com/lucasmpw/desafio-backend",
+      "repoOwner": "lucasmpw",
+      "repoName": "desafio-backend",
+      "defaultBranch": "master",
+      "stars": 33,
+      "license": null,
+      "updatedAt": "2019-06-25T20:16:52Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "contabilizei-fullstack-java-teste",
+      "title": "Teste Técnico Full-Stack Java e Web",
+      "company": "Contabilizei",
+      "area": "fullstack",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Case prático da Contabilizei voltado para desenvolvimento Full-Stack com Java, APIs RESTful, persistência relacional e interface web moderna.",
+      "techTags": [
+        "Java",
+        "REST API",
+        "SQL",
+        "Frontend",
+        "Testes"
+      ],
+      "repoUrl": "https://github.com/contabilizei/fullstack-java-teste",
+      "repoOwner": "contabilizei",
+      "repoName": "fullstack-java-teste",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 31,
+      "updatedAt": "2017-07-17T20:57:36Z",
+      "license": null
+    },
+    {
+      "id": "grupo-a-challenge-full-stack-web",
+      "title": "Plataforma de Gestão Acadêmica Full-Stack Web",
+      "company": "Grupo A Educação",
+      "area": "fullstack",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Desafio completo de CRUD acadêmico com validação de regras de negócio, API bem documentada, interface responsiva e documentação de arquitetura.",
+      "techTags": [
+        "TypeScript",
+        "Node.js",
+        "Vue",
+        "React",
+        "PostgreSQL"
+      ],
+      "repoUrl": "https://github.com/grupo-a/challenge-full-stack-web",
+      "repoOwner": "grupo-a",
+      "repoName": "challenge-full-stack-web",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 27,
+      "updatedAt": "2024-08-16T20:22:36Z",
+      "license": null
+    },
+    {
+      "id": "jsantos-examples-flexpag-desafio-backend",
+      "title": "jsantos-examples — flexpag desafio backend",
+      "company": "jsantos-examples",
+      "area": "backend",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "Desafio backend nível jr",
+      "techTags": [
+        "Java"
+      ],
+      "repoUrl": "https://github.com/jsantos-examples/flexpag-desafio-backend",
+      "repoOwner": "jsantos-examples",
+      "repoName": "flexpag-desafio-backend",
+      "defaultBranch": "main",
+      "stars": 26,
+      "license": null,
+      "updatedAt": "2023-03-07T23:27:26Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "maykon-jds-desafio-backend-nubank",
+      "title": "Maykon-JDS — desafio backend nubank",
+      "company": "Maykon-JDS",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por Maykon-JDS.",
+      "techTags": [
+        "Java"
+      ],
+      "repoUrl": "https://github.com/Maykon-JDS/desafio-backend-nubank",
+      "repoOwner": "Maykon-JDS",
+      "repoName": "desafio-backend-nubank",
+      "defaultBranch": "main",
+      "stars": 26,
+      "license": null,
+      "updatedAt": "2025-07-12T21:16:40Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "baratodev-desafio-frontend",
+      "title": "baratodev — desafio frontend",
+      "company": "baratodev",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio Vaga Frontend Barato Coletivo",
+      "techTags": [
+        "JavaScript",
+        "React",
+        "Vue",
+        "Angular",
+        "HTML",
+        "CSS",
+        "REST API"
+      ],
+      "repoUrl": "https://github.com/baratodev/desafio-frontend",
+      "repoOwner": "baratodev",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "master",
+      "stars": 24,
+      "license": null,
+      "updatedAt": "2020-02-18T23:14:07Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "owinteractive-desafio-backend",
+      "title": "owInteractive — desafio backend",
+      "company": "owInteractive",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Essa desafio vai testar seus conhecimentos em desenvolvimento entre outras tecnologias. Está preparado(a)?",
+      "techTags": [
+        "Node.js",
+        "PHP"
+      ],
+      "repoUrl": "https://github.com/owInteractive/desafio-backend",
+      "repoOwner": "owInteractive",
+      "repoName": "desafio-backend",
+      "defaultBranch": "master",
+      "stars": 24,
+      "license": null,
+      "updatedAt": "2023-08-02T14:46:50Z",
+      "source": "github-search:backend"
+    },
+    {
+      "id": "lumahealthhq-front-end-interview",
+      "title": "lumahealthhq — front end interview",
+      "company": "lumahealthhq",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por lumahealthhq.",
+      "techTags": [
+        "JavaScript"
+      ],
+      "repoUrl": "https://github.com/lumahealthhq/front-end-interview",
+      "repoOwner": "lumahealthhq",
+      "repoName": "front-end-interview",
+      "defaultBranch": "main",
+      "stars": 21,
+      "license": null,
+      "updatedAt": "2023-07-08T10:57:32Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "exajobs-datascience-collection",
+      "title": "exajobs — datascience collection",
+      "company": "exajobs",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "A collection of awesome software, libraries,  learning tutorials and frameworks, technical resources and cool stuff about Data Science.",
+      "techTags": [
+        "Machine Learning"
+      ],
+      "repoUrl": "https://github.com/exajobs/datascience-collection",
+      "repoOwner": "exajobs",
+      "repoName": "datascience-collection",
+      "defaultBranch": "main",
+      "stars": 15,
+      "license": "MIT",
+      "updatedAt": "2022-01-10T01:44:36Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "abdullahsaka-capital_one-data_challenge",
+      "title": "abdullahsaka — Capital One Data Challenge",
+      "company": "abdullahsaka",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Data Science Challenge",
+      "techTags": [
+        "Jupyter Notebook",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/abdullahsaka/Capital_One-Data_Challenge",
+      "repoOwner": "abdullahsaka",
+      "repoName": "Capital_One-Data_Challenge",
+      "defaultBranch": "main",
+      "stars": 12,
+      "license": null,
+      "updatedAt": "2021-05-14T18:36:59Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "cockroachlabs-field-sales-engineer-take-home-exercise",
+      "title": "cockroachlabs-field — sales engineer take home exercise",
+      "company": "cockroachlabs-field",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Quick technical exercise for those interested in Sales Engineering roles at Cockroach Labs",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/cockroachlabs-field/sales-engineer-take-home-exercise",
+      "repoOwner": "cockroachlabs-field",
+      "repoName": "sales-engineer-take-home-exercise",
+      "defaultBranch": "master",
+      "stars": 12,
+      "license": null,
+      "updatedAt": "2023-09-01T17:38:38Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "goncy-meli-challenge-fullstack",
+      "title": "goncy — meli challenge fullstack",
+      "company": "goncy",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Complete MercadoLibre challenge speedrun made in 1 hour",
+      "techTags": [
+        "TypeScript"
+      ],
+      "repoUrl": "https://github.com/goncy/meli-challenge-fullstack",
+      "repoOwner": "goncy",
+      "repoName": "meli-challenge-fullstack",
+      "defaultBranch": "main",
+      "stars": 12,
+      "license": null,
+      "updatedAt": "2021-11-16T14:35:13Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "chaordic-desafio-frontend",
+      "title": "chaordic — desafio frontend",
+      "company": "chaordic",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por chaordic.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/chaordic/desafio-frontend",
+      "repoOwner": "chaordic",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "master",
+      "stars": 11,
+      "license": null,
+      "updatedAt": "2023-03-01T06:10:38Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "victor-xavier21-desafio-frontend-mentor",
+      "title": "victor-xavier21 — desafio frontend mentor",
+      "company": "victor-xavier21",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por victor-xavier21.",
+      "techTags": [
+        "CSS"
+      ],
+      "repoUrl": "https://github.com/victor-xavier21/desafio-frontend-mentor",
+      "repoOwner": "victor-xavier21",
+      "repoName": "desafio-frontend-mentor",
+      "defaultBranch": "main",
+      "stars": 11,
+      "license": null,
+      "updatedAt": "2022-12-20T01:21:28Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "jiminny-join-the-team",
+      "title": "jiminny — join the team",
+      "company": "jiminny",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Interested in joining the Jiminny Engineering team? Start here!",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/jiminny/join-the-team",
+      "repoOwner": "jiminny",
+      "repoName": "join-the-team",
+      "defaultBranch": "master",
+      "stars": 10,
+      "license": null,
+      "updatedAt": "2024-03-29T17:26:29Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "stocaimaza-desafios-frontend",
+      "title": "stocaimaza — desafios frontend",
+      "company": "stocaimaza",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por stocaimaza.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/stocaimaza/desafios--frontend",
+      "repoOwner": "stocaimaza",
+      "repoName": "desafios--frontend",
+      "defaultBranch": "main",
+      "stars": 10,
+      "license": null,
+      "updatedAt": "2024-02-06T16:57:37Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "trademap-code-desafio-frontend",
+      "title": "TradeMap-Code — desafio frontend",
+      "company": "TradeMap-Code",
+      "area": "frontend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": ":boat: Venha fazer parte do nosso time front-end.",
+      "techTags": [
+        "FRONTEND"
+      ],
+      "repoUrl": "https://github.com/TradeMap-Code/desafio-frontend",
+      "repoOwner": "TradeMap-Code",
+      "repoName": "desafio-frontend",
+      "defaultBranch": "master",
+      "stars": 10,
+      "license": null,
+      "updatedAt": "2021-04-09T20:51:45Z",
+      "source": "github-search:frontend"
+    },
+    {
+      "id": "tachyonlabs-android-credit-card-input-exercise",
+      "title": "tachyonlabs — Android Credit Card Input Exercise",
+      "company": "tachyonlabs",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "This was a from-scratch \"take-home project\" assigned to me by a company I was interviewing with for an Android Developer role. They liked my submission well enough to bring me in for onsites, so I thought I'd put it up on GitHub as another code sample, as nothing about it is specific to that company. See the README for full details.",
+      "techTags": [
+        "Java",
+        "Android"
+      ],
+      "repoUrl": "https://github.com/tachyonlabs/Android-Credit-Card-Input-Exercise",
+      "repoOwner": "tachyonlabs",
+      "repoName": "Android-Credit-Card-Input-Exercise",
+      "defaultBranch": "master",
+      "stars": 9,
+      "license": null,
+      "updatedAt": "2019-07-25T23:53:08Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "ajaymache-bingo",
+      "title": "ajaymache — bingo",
+      "company": "ajaymache",
+      "area": "data",
+      "seniority": "senior",
+      "language": "en",
+      "description": "Simulation of advanced algorithmic and probabilistic bingo game",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/ajaymache/bingo",
+      "repoOwner": "ajaymache",
+      "repoName": "bingo",
+      "defaultBranch": "master",
+      "stars": 8,
+      "license": "MIT",
+      "updatedAt": "2018-01-11T03:19:59Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "delliv-tech-delliv-coding-challenge-fullstack-junior",
+      "title": "delliv-tech — delliv coding challenge fullstack junior",
+      "company": "delliv-tech",
+      "area": "fullstack",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "Bem-vindo(a) ao nosso desafio de código para desenvolvedores juniores! Se você é apaixonado(a) por tecnologia, tem sede por aprendizado e busca uma oportunidade para se desenvolver profissionalmente em uma empresa de delivery em rápido crescimento, este desafio é para você.",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/delliv-tech/delliv-coding-challenge-fullstack-junior",
+      "repoOwner": "delliv-tech",
+      "repoName": "delliv-coding-challenge-fullstack-junior",
+      "defaultBranch": "main",
+      "stars": 8,
+      "license": null,
+      "updatedAt": "2023-07-24T20:56:46Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "facundo-91-meli-challenge-fullstack",
+      "title": "facundo-91 — meli challenge fullstack",
+      "company": "facundo-91",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "MercadoLibre Clon made with Next.js",
+      "techTags": [
+        "JavaScript",
+        "Next.js"
+      ],
+      "repoUrl": "https://github.com/facundo-91/meli-challenge-fullstack",
+      "repoOwner": "facundo-91",
+      "repoName": "meli-challenge-fullstack",
+      "defaultBranch": "main",
+      "stars": 8,
+      "license": null,
+      "updatedAt": "2022-10-20T23:11:27Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "penseapp-challenge-fullstack",
+      "title": "penseapp — challenge fullstack",
+      "company": "penseapp",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "A challenge to test your skills!",
+      "techTags": [
+        "Flutter"
+      ],
+      "repoUrl": "https://github.com/penseapp/challenge-fullstack",
+      "repoOwner": "penseapp",
+      "repoName": "challenge-fullstack",
+      "defaultBranch": "main",
+      "stars": 8,
+      "license": null,
+      "updatedAt": "2022-08-30T01:03:04Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "delliv-tech-delliv-coding-challenge-fullstack-pleno",
+      "title": "delliv-tech — delliv coding challenge fullstack pleno",
+      "company": "delliv-tech",
+      "area": "fullstack",
+      "seniority": "pleno",
+      "language": "pt-BR",
+      "description": "Bem-vindo(a) ao nosso desafio de código para desenvolvedores plenos! Se você é apaixonado(a) por tecnologia, tem sede por aprendizado e busca uma oportunidade para se desenvolver profissionalmente em uma empresa de delivery em rápido crescimento, este desafio é para você.",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/delliv-tech/delliv-coding-challenge-fullstack-pleno",
+      "repoOwner": "delliv-tech",
+      "repoName": "delliv-coding-challenge-fullstack-pleno",
+      "defaultBranch": "main",
+      "stars": 7,
+      "license": null,
+      "updatedAt": "2023-07-10T15:25:08Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "system76-takehome_web_be",
+      "title": "System76 Web Backend Take-Home Project",
+      "company": "System76",
+      "area": "backend",
+      "seniority": "pleno",
+      "language": "en",
+      "description": "Projeto prático aberto da System76 utilizado em processos seletivos de engenharia backend, cobrindo modelagem de dados, APIs e cobertura de testes.",
+      "techTags": [
+        "Elixir",
+        "Phoenix",
+        "REST API",
+        "PostgreSQL",
+        "Testes"
+      ],
+      "repoUrl": "https://github.com/system76/takehome_web_be",
+      "repoOwner": "system76",
+      "repoName": "takehome_web_be",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 7,
+      "updatedAt": "2022-04-12T15:47:05Z",
+      "license": null
+    },
+    {
+      "id": "adib-cheesy-movies",
+      "title": "adib — Cheesy Movies",
+      "company": "adib",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "The hipster's movie app!",
+      "techTags": [
+        "Swift",
+        "REST API"
+      ],
+      "repoUrl": "https://github.com/adib/Cheesy-Movies",
+      "repoOwner": "adib",
+      "repoName": "Cheesy-Movies",
+      "defaultBranch": "master",
+      "stars": 6,
+      "license": "GPL-3.0",
+      "updatedAt": "2017-05-25T07:40:13Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "afondiel-ibm-data-science-professional-certificate-coursera",
+      "title": "afondiel — IBM Data Science Professional Certificate Coursera",
+      "company": "afondiel",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "IBM Data Science Professional Certificate Coursera Notes",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/afondiel/IBM-Data-Science-Professional-Certificate-Coursera",
+      "repoOwner": "afondiel",
+      "repoName": "IBM-Data-Science-Professional-Certificate-Coursera",
+      "defaultBranch": "main",
+      "stars": 6,
+      "license": null,
+      "updatedAt": "2025-04-15T15:53:53Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "brotzky-lightyear-io",
+      "title": "brotzky — lightyear.io",
+      "company": "brotzky",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Dennis Brotzky's take home challenge submission",
+      "techTags": [
+        "JavaScript",
+        "React"
+      ],
+      "repoUrl": "https://github.com/brotzky/lightyear.io",
+      "repoOwner": "brotzky",
+      "repoName": "lightyear.io",
+      "defaultBranch": "master",
+      "stars": 6,
+      "license": null,
+      "updatedAt": "2018-03-25T23:50:47Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "techno-disaster-take-home-projects",
+      "title": "techno-disaster — Take Home Projects",
+      "company": "techno-disaster",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Flutter projects companies give as a take home assignment",
+      "techTags": [
+        "Dart",
+        "Flutter"
+      ],
+      "repoUrl": "https://github.com/techno-disaster/Take-Home-Projects",
+      "repoOwner": "techno-disaster",
+      "repoName": "Take-Home-Projects",
+      "defaultBranch": "master",
+      "stars": 6,
+      "license": "MIT",
+      "updatedAt": "2021-02-08T07:51:01Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "ekagra-ranjan-optimal-bidding",
+      "title": "ekagra-ranjan — Optimal Bidding",
+      "company": "ekagra-ranjan",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Inter IIT Techmeet 2017, IIT Madras - Data Science Competition",
+      "techTags": [
+        "Jupyter Notebook",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/ekagra-ranjan/Optimal-Bidding",
+      "repoOwner": "ekagra-ranjan",
+      "repoName": "Optimal-Bidding",
+      "defaultBranch": "master",
+      "stars": 5,
+      "license": null,
+      "updatedAt": "2020-05-21T18:19:39Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "jeanbou-tech-interview-questions",
+      "title": "Real Tech Interview Coding & Data Problems",
+      "company": "Comunidade Global",
+      "area": "data",
+      "seniority": "senior",
+      "language": "en",
+      "description": "Coleção de problemas técnicos reais e estudos de caso resolvidos em processos seletivos de empresas globais como Meta, Goldman Sachs, Barclays e Rakuten.",
+      "techTags": [
+        "Python",
+        "Algoritmos",
+        "SQL",
+        "Data Analysis"
+      ],
+      "repoUrl": "https://github.com/jeanbou/tech-interview-questions",
+      "repoOwner": "jeanbou",
+      "repoName": "tech-interview-questions",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 5,
+      "updatedAt": "2025-06-27T14:13:43Z",
+      "license": null
+    },
+    {
+      "id": "rushkv-dmia",
+      "title": "rushkv — DMIA",
+      "company": "rushkv",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Data Science Challenges and Homeworks from Data Mining in Action  course in MIPT",
+      "techTags": [
+        "Jupyter Notebook",
+        "Python",
+        "Machine Learning",
+        "Pandas"
+      ],
+      "repoUrl": "https://github.com/rushkv/DMIA",
+      "repoOwner": "rushkv",
+      "repoName": "DMIA",
+      "defaultBranch": "master",
+      "stars": 5,
+      "license": null,
+      "updatedAt": "2017-03-26T21:54:00Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "fhellipy-challenge-fullstack-saludii",
+      "title": "Fhellipy — challenge fullstack saludii",
+      "company": "Fhellipy",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por Fhellipy.",
+      "techTags": [
+        "TypeScript"
+      ],
+      "repoUrl": "https://github.com/Fhellipy/challenge-fullstack-saludii",
+      "repoOwner": "Fhellipy",
+      "repoName": "challenge-fullstack-saludii",
+      "defaultBranch": "main",
+      "stars": 3,
+      "license": null,
+      "updatedAt": "2024-05-06T22:27:29Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "iannak-challenge-fullstack",
+      "title": "iannak — challenge fullstack",
+      "company": "iannak",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Backend: NestJs, Prisma e Frontend: ReactJs, TS, Redux, Styled Component",
+      "techTags": [
+        "TypeScript",
+        "React"
+      ],
+      "repoUrl": "https://github.com/iannak/challenge-fullstack",
+      "repoOwner": "iannak",
+      "repoName": "challenge-fullstack",
+      "defaultBranch": "master",
+      "stars": 3,
+      "license": null,
+      "updatedAt": "2024-06-18T21:24:31Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "a-l-desenvolvimento-challenge-fullstack",
+      "title": "A-L-Desenvolvimento — challenge fullstack",
+      "company": "A-L-Desenvolvimento",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Teste de conhecimentos básicos de Laravel",
+      "techTags": [
+        "PHP"
+      ],
+      "repoUrl": "https://github.com/A-L-Desenvolvimento/challenge-fullstack",
+      "repoOwner": "A-L-Desenvolvimento",
+      "repoName": "challenge-fullstack",
+      "defaultBranch": "main",
+      "stars": 2,
+      "license": null,
+      "updatedAt": "2025-01-10T14:46:05Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "b2w-marketplace-challenge-fullstack",
+      "title": "b2w-marketplace — challenge fullstack",
+      "company": "b2w-marketplace",
+      "area": "fullstack",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Repositório público de desafio técnico mantido por b2w-marketplace.",
+      "techTags": [
+        "FULLSTACK"
+      ],
+      "repoUrl": "https://github.com/b2w-marketplace/challenge-fullstack",
+      "repoOwner": "b2w-marketplace",
+      "repoName": "challenge-fullstack",
+      "defaultBranch": "master",
+      "stars": 2,
+      "license": null,
+      "updatedAt": "2018-01-29T21:54:10Z",
+      "source": "github-search:fullstack"
+    },
+    {
+      "id": "philbert-take-home-tech-test",
+      "title": "Pragmatic QA & Automation Take-Home Blueprint",
+      "company": "Open Source Blueprint",
+      "area": "qa",
+      "seniority": "pleno",
+      "language": "en",
+      "description": "Blueprint aberto de teste técnico focado em automação pragmática, cobertura de cenários críticos, clareza de README e histórico limpo de commits.",
+      "techTags": [
+        "Automação",
+        "QA",
+        "CI/CD",
+        "Testes"
+      ],
+      "repoUrl": "https://github.com/philbert/take-home-tech-test",
+      "repoOwner": "philbert",
+      "repoName": "take-home-tech-test",
+      "defaultBranch": "main",
+      "source": "curadoria-inicial",
+      "featured": false,
+      "stars": 2,
+      "updatedAt": "2021-02-21T17:43:59Z",
+      "license": "CC0-1.0"
+    },
+    {
+      "id": "rvsandeep-h1b-analytics",
+      "title": "rvsandeep — H1B Analytics",
+      "company": "rvsandeep",
+      "area": "data",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "Coding Challenge as part of Insight Data Engineering Program",
+      "techTags": [
+        "Python",
+        "Machine Learning"
+      ],
+      "repoUrl": "https://github.com/rvsandeep/H1B-Analytics",
+      "repoOwner": "rvsandeep",
+      "repoName": "H1B-Analytics",
+      "defaultBranch": "master",
+      "stars": 2,
+      "license": null,
+      "updatedAt": "2018-10-30T14:33:57Z",
+      "source": "github-search:data"
+    },
+    {
+      "id": "iamageo-mobile-challenges",
+      "title": "Acervo de Testes Práticos Mobile",
+      "company": "Comunidade Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Coleção de desafios reais aplicados para vagas Android, iOS e multiplataforma, com foco em consumo de APIs, UI fluida e arquitetura limpa.",
+      "techTags": [
+        "Android",
+        "Kotlin",
+        "Swift",
+        "Flutter",
+        "React Native"
+      ],
+      "repoUrl": "https://github.com/iamageo/mobile-challenges",
+      "repoOwner": "iamageo",
+      "repoName": "mobile-challenges",
+      "defaultBranch": "master",
+      "source": "curadoria-inicial",
+      "featured": false
+    },
+    {
+      "id": "btgpactualdigitaldev-android-challenge-btg",
+      "title": "Android Challenge BTG — android challenge BTG",
+      "company": "Android Challenge BTG",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "btgpactual.com |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/btgpactualdigitaldev/android-challenge-BTG",
+      "repoOwner": "btgpactualdigitaldev",
+      "repoName": "android-challenge-BTG",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "aircall-android-test",
+      "title": "Android Test — android test",
+      "company": "Android Test",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "aircall.io |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/aircall/android-test",
+      "repoOwner": "aircall",
+      "repoName": "android-test",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "iclinic-api-desafio-mobile",
+      "title": "API Desafio Mobile — api desafio mobile",
+      "company": "API Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "iclinic.com.br |",
+      "techTags": [
+        "REST API"
+      ],
+      "repoUrl": "https://github.com/iclinic/api-desafio-mobile",
+      "repoOwner": "iclinic",
+      "repoName": "api-desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "hurbcom-challenge-alpha",
+      "title": "Challenge Alpha — challenge alpha",
+      "company": "Challenge Alpha",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "hurb.com/br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/hurbcom/challenge-alpha",
+      "repoOwner": "hurbcom",
+      "repoName": "challenge-alpha",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "b2w-marketplace-challenge-android",
+      "title": "Challenge Android — challenge android",
+      "company": "Challenge Android",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "en",
+      "description": "ri.b2w.digital |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/b2w-marketplace/challenge-android",
+      "repoOwner": "b2w-marketplace",
+      "repoName": "challenge-android",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "mobile-clarobrasil-claro-brasil-challenge-android",
+      "title": "Claro Brasil Challenge Android — claro brasil challenge android",
+      "company": "Claro Brasil Challenge Android",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "claro.com.br |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/mobile-clarobrasil/claro-brasil-challenge-android",
+      "repoOwner": "mobile-clarobrasil",
+      "repoName": "claro-brasil-challenge-android",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "fotontech-join",
+      "title": "Code → — join",
+      "company": "Code →",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Code → (FotonTech/join) indexado a partir de CollabCodeTech/backend-challenges.",
+      "techTags": [
+        "BACKEND"
+      ],
+      "repoUrl": "https://github.com/FotonTech/join",
+      "repoOwner": "FotonTech",
+      "repoName": "join",
+      "source": "CollabCodeTech/backend-challenges"
+    },
+    {
+      "id": "concretesolutions-qa-recruiting-brazil",
+      "title": "Code → — qa recruiting brazil",
+      "company": "Code →",
+      "area": "qa",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Code → (concretesolutions/qa-recruiting-brazil) indexado a partir de qa-brasil/qa-challenges.",
+      "techTags": [
+        "QA"
+      ],
+      "repoUrl": "https://github.com/concretesolutions/qa-recruiting-brazil",
+      "repoOwner": "concretesolutions",
+      "repoName": "qa-recruiting-brazil",
+      "source": "qa-brasil/qa-challenges"
+    },
+    {
+      "id": "olisaude-teste-dev-backend",
+      "title": "Code → — teste dev backend",
+      "company": "Code →",
+      "area": "backend",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Code → (olisaude/teste-dev-backend) indexado a partir de CollabCodeTech/backend-challenges.",
+      "techTags": [
+        "BACKEND"
+      ],
+      "repoUrl": "https://github.com/olisaude/teste-dev-backend",
+      "repoOwner": "olisaude",
+      "repoName": "teste-dev-backend",
+      "source": "CollabCodeTech/backend-challenges"
+    },
+    {
+      "id": "pagnet-desafio-front-android",
+      "title": "Desafio Front Android — desafio front android",
+      "company": "Desafio Front Android",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "useblu.com.br |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/Pagnet/desafio-front-android",
+      "repoOwner": "Pagnet",
+      "repoName": "desafio-front-android",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "ciandt-mobile-desafio-mobile",
+      "title": "Desafio Mobile — desafio mobile",
+      "company": "Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "br.ciandt.com |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/ciandt-mobile/desafio-mobile",
+      "repoOwner": "ciandt-mobile",
+      "repoName": "desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "marketpayconductor-desafio-mobile",
+      "title": "Desafio Mobile — desafio mobile",
+      "company": "Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "conductor.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/marketpayconductor/desafio-mobile",
+      "repoOwner": "marketpayconductor",
+      "repoName": "desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "fulllabs2totalcommit-desafio-mobile",
+      "title": "Desafio Mobile — desafio mobile",
+      "company": "Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "fulllab.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/fulllabS2totalcommit/desafio-mobile",
+      "repoOwner": "fulllabS2totalcommit",
+      "repoName": "desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "safetysystemtechnology-desafio-mobile",
+      "title": "Desafio Mobile — desafio mobile",
+      "company": "Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "safetysystemtechnology.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/safetysystemtechnology/desafio-mobile",
+      "repoOwner": "safetysystemtechnology",
+      "repoName": "desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "stone-payments-desafio-mobile",
+      "title": "Desafio Mobile — desafio mobile",
+      "company": "Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "stone.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/stone-payments/desafio-mobile",
+      "repoOwner": "stone-payments",
+      "repoName": "desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "warrenbrasil-desafio-warren-mobile",
+      "title": "Desafio Warren Mobile — desafio warren mobile",
+      "company": "Desafio Warren Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "warrenbrasil.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/warrenbrasil/desafio-warren-mobile",
+      "repoOwner": "warrenbrasil",
+      "repoName": "desafio-warren-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "globoi-globoplay-desafio-mobile",
+      "title": "Globoplay Desafio Mobile — globoplay desafio mobile",
+      "company": "Globoplay Desafio Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Globoplay Desafio Mobile (globoi/globoplay-desafio-mobile) indexado a partir de robsonsilv4/mobile-challenges.",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/globoi/globoplay-desafio-mobile",
+      "repoOwner": "globoi",
+      "repoName": "globoplay-desafio-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "amaroteam-mobile-android-challenge",
+      "title": "Mobile Android Challenge — mobile android challenge",
+      "company": "Mobile Android Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Mobile Android Challenge (amaroteam/mobile-android-challenge) indexado a partir de robsonsilv4/mobile-challenges.",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/amaroteam/mobile-android-challenge",
+      "repoOwner": "amaroteam",
+      "repoName": "mobile-android-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "consultaremedios-mobile-android-challenge",
+      "title": "Mobile Android Challenge — mobile android challenge",
+      "company": "Mobile Android Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "consultaremedios.com.br |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/ConsultaRemedios/mobile-android-challenge",
+      "repoOwner": "ConsultaRemedios",
+      "repoName": "mobile-android-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "btgpactualdigitaldev-mobile-challenge",
+      "title": "Mobile Challenge — mobile challenge",
+      "company": "Mobile Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "btgpactual.com |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/btgpactualdigitaldev/mobile-challenge",
+      "repoOwner": "btgpactualdigitaldev",
+      "repoName": "mobile-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "capitual-mobile-challenge",
+      "title": "Mobile Challenge — mobile challenge",
+      "company": "Mobile Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "capitual.com |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/capitual/mobile-challenge",
+      "repoOwner": "capitual",
+      "repoName": "mobile-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "ocadotechnology-mobile-challenge",
+      "title": "Mobile Challenge — mobile challenge",
+      "company": "Mobile Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "ocadotechnology.com |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/ocadotechnology/mobile-challenge",
+      "repoOwner": "ocadotechnology",
+      "repoName": "mobile-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "snowmanlabs-mobile-challenge",
+      "title": "Mobile Challenge — mobile challenge",
+      "company": "Mobile Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "snowmanlabs.com |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/snowmanlabs/mobile-challenge",
+      "repoOwner": "snowmanlabs",
+      "repoName": "mobile-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "stoodibr-mobile-challenge",
+      "title": "Mobile Challenge — mobile challenge",
+      "company": "Mobile Challenge",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "stoodi.com.br |",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/stoodibr/mobile-challenge",
+      "repoOwner": "stoodibr",
+      "repoName": "mobile-challenge",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "brighthr-technicaltest-android",
+      "title": "Technical Test Android — TechnicalTest.Android",
+      "company": "Technical Test Android",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "brighthr.com |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/brighthr/TechnicalTest.Android",
+      "repoOwner": "brighthr",
+      "repoName": "TechnicalTest.Android",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "ciclic-test-android",
+      "title": "Test Android — test android",
+      "company": "Test Android",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "ciclic.com.br |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/ciclic/test-android",
+      "repoOwner": "ciclic",
+      "repoName": "test-android",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "aikodigital-teste-android-estagio-v1",
+      "title": "Teste Android Estágio V1 — teste android estagio v1",
+      "company": "Teste Android Estágio V1",
+      "area": "mobile",
+      "seniority": "junior",
+      "language": "pt-BR",
+      "description": "aiko.digital |",
+      "techTags": [
+        "Android"
+      ],
+      "repoUrl": "https://github.com/aikodigital/teste-android-estagio-v1",
+      "repoOwner": "aikodigital",
+      "repoName": "teste-android-estagio-v1",
+      "source": "robsonsilv4/mobile-challenges"
+    },
+    {
+      "id": "skore-io-teste-mobile",
+      "title": "Teste Mobile — teste mobile",
+      "company": "Teste Mobile",
+      "area": "mobile",
+      "seniority": "nao-especificado",
+      "language": "pt-BR",
+      "description": "Desafio técnico real da Teste Mobile (skore-io/teste-mobile) indexado a partir de robsonsilv4/mobile-challenges.",
+      "techTags": [
+        "MOBILE"
+      ],
+      "repoUrl": "https://github.com/skore-io/teste-mobile",
+      "repoOwner": "skore-io",
+      "repoName": "teste-mobile",
+      "source": "robsonsilv4/mobile-challenges"
+    }
+  ]
+}

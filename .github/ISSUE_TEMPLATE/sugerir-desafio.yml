@@ -1,0 +1,78 @@
+name: Sugerir novo desafio técnico
+description: Envie um desafio técnico público de vaga DEV para ser adicionado ao catálogo gratuito.
+title: "[Desafio] "
+labels: ["novo-desafio", "comunidade"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a comunidade DEV! Preencha os campos abaixo com um repositório **público** de desafio técnico real.
+  - type: input
+    id: company
+    attributes:
+      label: Empresa ou Comunidade
+      placeholder: Ex. PicPay, Nubank, iFood, Backend BR...
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Título do desafio
+      placeholder: Ex. API de Transferências Simplificadas
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: URL pública do repositório (GitHub)
+      placeholder: https://github.com/empresa/desafio
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área principal
+      options:
+        - frontend
+        - backend
+        - fullstack
+        - mobile
+        - qa
+        - devops
+        - data
+    validations:
+      required: true
+  - type: dropdown
+    id: seniority
+    attributes:
+      label: Senioridade
+      options:
+        - nao-especificado
+        - junior
+        - pleno
+        - senior
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Idioma do enunciado
+      options:
+        - pt-BR
+        - en
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tecnologias / Stacks principais (separadas por vírgula)
+      placeholder: Ex. TypeScript, React, Node.js, PostgreSQL
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Resumo curto do desafio
+      placeholder: Descreva em 1-2 frases o que o desafio pede e quais habilidades ele avalia.
+    validations:
+      required: true

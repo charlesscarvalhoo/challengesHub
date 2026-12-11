@@ -1,0 +1,71 @@
+{
+  "aggregators": [
+    {
+      "repo": "felipefialho/frontend-challenges",
+      "area": "frontend",
+      "branch": "master",
+      "readmePath": "README.md",
+      "maxItems": 35
+    },
+    {
+      "repo": "CollabCodeTech/backend-challenges",
+      "area": "backend",
+      "branch": "master",
+      "readmePath": "README.md",
+      "maxItems": 35
+    },
+    {
+      "repo": "backend-br/desafios",
+      "area": "backend",
+      "branch": "master",
+      "readmePath": "README.md",
+      "maxItems": 25
+    },
+    {
+      "repo": "robsonsilv4/mobile-challenges",
+      "area": "mobile",
+      "branch": "master",
+      "readmePath": "README.md",
+      "maxItems": 25
+    },
+    {
+      "repo": "qa-brasil/qa-challenges",
+      "area": "qa",
+      "branch": "main",
+      "readmePath": "README.md",
+      "maxItems": 25
+    }
+  ],
+  "searchQueries": [
+    {
+      "query": "topic:take-home-test archived:false",
+      "defaultArea": "fullstack",
+      "perPage": 12
+    },
+    {
+      "query": "topic:devops-challenges archived:false",
+      "defaultArea": "devops",
+      "perPage": 10
+    },
+    {
+      "query": "topic:data-science-challenges archived:false",
+      "defaultArea": "data",
+      "perPage": 10
+    },
+    {
+      "query": "\"desafio-backend\" in:name archived:false",
+      "defaultArea": "backend",
+      "perPage": 10
+    },
+    {
+      "query": "\"desafio-frontend\" in:name archived:false",
+      "defaultArea": "frontend",
+      "perPage": 10
+    },
+    {
+      "query": "\"challenge-fullstack\" in:name archived:false",
+      "defaultArea": "fullstack",
+      "perPage": 10
+    }
+  ]
+}
